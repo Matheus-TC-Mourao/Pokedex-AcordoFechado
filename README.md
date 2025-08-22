@@ -80,6 +80,7 @@ Você pode testar os endpoints diretamente no **Thunder Client**, **Postman** ou
 
 ## Ideias de Melhorias
 
+- **Tempo de carregamento**.
 - **Filtro por tipo**.
 - **Paginação completa** da PokéAPI (carregar todos os pokémons com paginação).
 - **Favoritar pokémons**:
