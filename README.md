@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pokédex – Next.js + PokéAPI
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![PokéAPI](https://img.shields.io/badge/API-PokéAPI-FD1D1D?style=for-the-badge&logo=pokemon&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/UI-shadcn/ui-000000?style=for-the-badge)
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Objetivo do Projeto
+O objetivo deste projeto é construir uma **Pokédex** utilizando **Next.js**, integrando a **PokéAPI** para listar, detalhar os pokémons.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Descrição
+A aplicação consiste em:
+- **Página inicial** com listagem dos pokémons.
+- **Busca por nome**.
+- **Página de detalhes** de cada pokémon (com nome, tipos, habilidades e estatísticas).
+- **Skeletons de carregamento** para lista e página de detalhes.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Backend dentro do Next.js
+O backend foi implementado no **próprio Next.js**.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Foi pensado dessa forma por ser um projeto simples, no entanto para algo mais robusto é viável a separação do backend, principalmente pela transformação e tratamento de dados.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Como Executar o Projeto
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Pré-requisitos
+- **Node.js** versão 18+
+- **npm** ou **yarn**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 🔧 Passos
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/pokedex.git
+   cd pokedex
+
+2. Instale as dependências:
+   ```bash
+   npm install
+   # ou
+   yarn install
+
+3. Execute o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   # ou
+   yarn dev
+
+4. Acesse a aplicação no navegador:
+   ```bash
+   http://localhost:3000
+
+---
+
+## Acessando o Backend via Thunder Client ou Postman
+
+Você pode testar os endpoints diretamente no **Thunder Client**, **Postman** ou qualquer cliente HTTP.
+
+### Endpoints Principais
+
+1. **Listar Pokémons (paginado)**
+   ```bash
+   GET http://localhost:3000/api/pokemons
+
+2. **Detalhes de um Pokémon**
+   ```bash
+    GET http://localhost:3000/api/pokemons/:nameOrId
+
+- Substitua `:nameOrId` pelo **nome** ou **ID** do pokémon.
+- Retorna dados padronizados com informações como: nome, tipos, habilidades, stats e imagem oficial.
+
+---
+
+## Ideias de Melhorias
+
+- **Filtro por tipo**.
+- **Paginação completa** da PokéAPI (carregar todos os pokémons com paginação).
+- **Favoritar pokémons**:
+  - Botão de estrela para marcar favoritos.
+  - Página dedicada para visualizar somente os favoritos.
+- **Cache de dados** para reduzir chamadas repetidas à PokéAPI.
+
+## Preview
+
+### Página Inicial
+![Pokédex Lista](/public/pokedex-laptop.png)
+
+### Página de Detalhes
+![Pokédex Detalhe](/public/pokedex-details.png)
