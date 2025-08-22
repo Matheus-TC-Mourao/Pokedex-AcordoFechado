@@ -38,8 +38,8 @@ Foi pensado dessa forma por ser um projeto simples, no entanto para algo mais ro
 ### 🔧 Passos
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-usuario/pokedex.git
-   cd pokedex
+   git clone https://github.com/Matheus-TC-Mourao/Pokedex-AcordoFechado.git
+   cd Pokedex-AcordoFechado
 
 2. Instale as dependências:
    ```bash
@@ -59,13 +59,13 @@ Foi pensado dessa forma por ser um projeto simples, no entanto para algo mais ro
 
 ---
 
-## Acessando o Backend via Thunder Client ou Postman
+## Acessando o Backend
 
 Você pode testar os endpoints diretamente no **Thunder Client**, **Postman** ou qualquer cliente HTTP.
 
 ### Endpoints Principais
 
-1. **Listar Pokémons (paginado)**
+1. **Listar Pokémons**
    ```bash
    GET http://localhost:3000/api/pokemons
 
